@@ -1,5 +1,9 @@
 # What's new
 
+## 0.46.0
+
+- Fans and air purifiers: a device with its own modes (such as Auto, Sleep and Turbo) now has a button for each in its controls, and its tile says which mode it is in.
+
 ## 0.45.6
 
 - Usage: the empty-room AC card recognises more of the automations that switch an AC off.
