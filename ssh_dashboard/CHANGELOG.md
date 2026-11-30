@@ -1,5 +1,9 @@
 # What's new
 
+## 0.46.1
+
+- Settings: importing a saved setup no longer removes the rooms each person may see.
+
 ## 0.46.0
 
 - Fans and air purifiers: a device with its own modes (such as Auto, Sleep and Turbo) now has a button for each in its controls, and its tile says which mode it is in.
