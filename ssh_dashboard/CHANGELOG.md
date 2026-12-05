@@ -1,5 +1,10 @@
 # What's new
 
+## 0.46.2
+
+- Cameras: saving a clip from a recording keeps working with the newest version of the recorder's connection.
+- Fans and air purifiers: choosing a mode while the device is off now turns it on in that mode.
+
 ## 0.46.1
 
 - Settings: importing a saved setup no longer removes the rooms each person may see.
