@@ -1,5 +1,9 @@
 # What's new
 
+## 0.47.0
+
+- Security: rooms, users and household settings can now be changed only from the web dashboard, not from the phone app. A lost phone can no longer change who has access to your home.
+
 ## 0.46.2
 
 - Cameras: saving a clip from a recording keeps working with the newest version of the recorder's connection.
