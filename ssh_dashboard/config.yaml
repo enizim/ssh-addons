@@ -1,5 +1,5 @@
 name: SSH Smart Home Dashboard
-version: "0.47.0"
+version: "0.47.1"
 slug: ssh_dashboard
 image: "ghcr.io/enizim/ssh-dashboard-{arch}"
 description: >-

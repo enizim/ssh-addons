@@ -1,5 +1,10 @@
 # What's new
 
+## 0.47.1
+
+- New look: the dashboard shows the new logo on the sign-in screen, in the menu and as its icon.
+- Electricity: the default fixed charge per bill is now 80 SAR, for the new residential tariff from 1 January 2027. If you have already set your own tariff, it is not changed.
+
 ## 0.47.0
 
 - Security: rooms, users and household settings can now be changed only from the web dashboard, not from the phone app. A lost phone can no longer change who has access to your home.
