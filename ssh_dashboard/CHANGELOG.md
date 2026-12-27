@@ -1,5 +1,9 @@
 # What's new
 
+## 0.48.0
+
+- Your own order: press Reorder in a room, on Home (scenes and favourites) or on All rooms, then drag the tiles where you want them. Each person keeps their own order.
+
 ## 0.47.1
 
 - New look: the dashboard shows the new logo on the sign-in screen, in the menu and as its icon.
