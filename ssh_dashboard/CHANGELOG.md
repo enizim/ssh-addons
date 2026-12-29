@@ -1,5 +1,17 @@
 # What's new
 
+## 0.49.3
+
+- Water: the daily average and "water left" now use only days the tank could measure, and follow your recent use. Days when the supply kept the tank full are left blank instead of counting as 0 L.
+
+## 0.49.0
+
+- Notifications: in Settings → Notifications, tap the phone button on a device you follow to get its changes on your phone too, for example when the front door opens. Without it, changes stay in your inbox as before.
+
+## 0.48.1
+
+- Water: admins get an alert on their phone when a water tank falls below 40%, so there is time to check the supply before it runs out.
+
 ## 0.48.0
 
 - Your own order: press Reorder in a room, on Home (scenes and favourites) or on All rooms, then drag the tiles where you want them. Each person keeps their own order.
