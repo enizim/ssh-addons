@@ -1,5 +1,9 @@
 # What's new
 
+## 0.49.4
+
+- Cameras: live video and recordings now work on newer systems too. On some new installations cameras showed only still pictures.
+
 ## 0.49.3
 
 - Water: the daily average and "water left" now use only days the tank could measure, and follow your recent use. Days when the supply kept the tank full are left blank instead of counting as 0 L.
